@@ -1,6 +1,6 @@
 # Functional Architecture 
 
-tbd.
+https://github.com/hedes-gs/WorkflowGs/blob/master/documents/architecture_3.png
 
 # Technical Architecture 
 
