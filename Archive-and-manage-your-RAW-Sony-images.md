@@ -10,7 +10,7 @@ Though an UI, you can then
 
 Currently, it is validated on a cluster of 6 machines like https://www.fit-pc.com/web/products/ipc2 running the linux distribution Ubuntu, each one having an Intel I7, 16Go, 1 disk 512Gb SSD, and 1 2To disk.
 As this is running on a hbase/hdfs/kafka cluster, you can quickly add a new machine to increase automatically the available disk space to store more images. This is a main advantage on a NAS.
-
+Today, only SONY raw are supported.
 
 the big data technologies used are :
 - kafka, kafka stream
