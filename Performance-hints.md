@@ -1,3 +1,6 @@
+# Compute key for each image
+TBD.
+
 # Filter out duplicates
 TBD.
 
